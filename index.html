@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Happy Birthday Mani - Flappy Bird Game 🐦</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-background">
+        <div class="stars"></div>
+        <div class="confetti"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Front Page / Menu -->
+        <div id="menu" class="menu-section active">
+            <div class="menu-content">
+                <div class="birthday-banner">
+                    <h1 class="birthday-title">🎂 HAPPY BIRTHDAY 🎂</h1>
+                    <h2 class="birthday-name">MANI</h2>
+                </div>
+                
+                <div class="game-preview-small">
+                    <p>Play the Birthday Flappy Bird Game</p>
+                    <div class="mini-bird-animation">
+                        <div class="mini-bird">🐦</div>
+                    </div>
+                </div>
+
+                <button class="start-button" onclick="startGame()">
+                    <span>🎮 PLAY NOW 🎮</span>
+                </button>
+
+                <div class="birthday-info">
+                    <p>Have Fun & Enjoy Your Special Day!</p>
+                    <div class="balloon-container">
+                        <div class="balloon red"></div>
+                        <div class="balloon blue"></div>
+                        <div class="balloon yellow"></div>
+                        <div class="balloon green"></div>
+                        <div class="balloon purple"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Section -->
+        <div id="gameContainer" class="game-section">
+            <div class="game-header">
+                <div class="game-info">
+                    <div class="score-box">
+                        <span class="label">Score</span>
+                        <span class="value" id="score">0</span>
+                    </div>
+                    <div class="birthday-text-game">🎉 HAPPY BIRTHDAY MANI 🎉</div>
+                    <div class="score-box">
+                        <span class="label">Best</span>
+                        <span class="value" id="bestScore">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <canvas id="gameCanvas"></canvas>
+
+            <div class="game-controls">
+                <p>🕐 Wait for countdown... | Then Press SPACE or Click to Flap 🐦</p>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOver" class="game-over-section">
+            <div class="game-over-content">
+                <h1>🎊 GAME OVER 🎊</h1>
+                <div class="birthday-message">
+                    <p>Happy Birthday, Mani!</p>
+                    <div class="fireworks-static"></div>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-label">Your Score</span>
+                        <span class="stat-value" id="finalScore">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Best Score</span>
+                        <span class="stat-value" id="bestScoreFinal">0</span>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="btn-play" onclick="startGame()">🔄 Play Again</button>
+                    <button class="btn-menu" onclick="goToMenu()">🏠 Back to Menu</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

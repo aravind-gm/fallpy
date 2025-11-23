@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Happy Birthday Mani - Flappy Bird Setup</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 20px;
+            max-width: 600px;
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .btn-play {
+            background: linear-gradient(45deg, #32CD32, #00FF00);
+            color: black;
+        }
+
+        .btn-play:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(50, 205, 50, 0.5);
+        }
+
+        .btn-readme {
+            background: linear-gradient(45deg, #FF1493, #FF69B4);
+            color: white;
+        }
+
+        .btn-readme:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(255, 20, 147, 0.5);
+        }
+
+        .info {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border: 2px dashed rgba(255, 255, 255, 0.3);
+        }
+
+        .info h3 {
+            margin-bottom: 10px;
+        }
+
+        .info p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        code {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Happy Birthday Mani 🎉</h1>
+        <h2 style="font-size: 32px; margin-bottom: 30px;">Flappy Bird Game</h2>
+        
+        <p>Welcome to your special birthday edition of Flappy Bird!</p>
+
+        <div class="button-group">
+            <button class="btn-play" onclick="playGame()">🎮 PLAY GAME NOW</button>
+            <button class="btn-readme" onclick="readInstructions()">📖 INSTRUCTIONS</button>
+        </div>
+
+        <div class="info">
+            <h3>📋 How to Play:</h3>
+            <p>✓ Use SPACEBAR or click to make the bird flap</p>
+            <p>✓ Avoid the green pipes</p>
+            <p>✓ Don't hit the ground or ceiling</p>
+            <p>✓ Each pipe you pass = 1 point</p>
+            <p>✓ Try to beat your high score!</p>
+        </div>
+
+        <div class="info" style="margin-top: 20px;">
+            <h3>🎮 Game Files:</h3>
+            <p style="font-size: 13px;">All game files are ready in this folder:</p>
+            <p><code>index.html</code> · <code>style.css</code> · <code>game.js</code></p>
+        </div>
+    </div>
+
+    <script>
+        function playGame() {
+            // Navigate to the game
+            window.location.href = 'index.html';
+        }
+
+        function readInstructions() {
+            alert(`
+🎮 FLAPPY BIRD BIRTHDAY GAME - INSTRUCTIONS
+
+📖 HOW TO PLAY:
+- Press SPACEBAR or click to make the bird flap
+- Navigate through the green pipes
+- Don't hit the pipes, ground, or ceiling
+- Each pipe you pass gives you 1 point
+
+🎮 CONTROLS:
+- SPACEBAR: Flap
+- MOUSE CLICK: Flap
+- TOUCH (Mobile): Tap to flap
+
+🏆 SCORING:
+- 1 point per pipe passed
+- Your best score is saved automatically
+- Try to beat your personal record!
+
+🎨 FEATURES:
+- Beautiful animated graphics
+- Birthday theme with celebrations
+- Smooth physics
+- Particle effects
+- Mobile-friendly
+
+Have fun and Happy Birthday! 🎉
+            `);
+        }
+    </script>
+</body>
+</html>
